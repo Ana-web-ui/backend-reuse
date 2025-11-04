@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "reusechatbot",
+  "private_key_id": "84a83dec4517f792bccb2e0cc57d20edcd3a5e05",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDk9NJQ39tbK0n7\n17FRKtXOrBZxiqGTTJ/fomUZfCwM6cCukvXngAp6vvsoo+JHymPQGzfEHU0BORCT\nG0D+wsxrhYgv/jrlL/vd8Vu+wqrcRCymvflRfurw6bxgrZEYWOiUYH8Eul7n+MCT\nEYKxG5pWKeeUFhpjp5ExTgZx4/BLk70Qq9HUiddNaPE7kTV/MJlJ/FQdHTB2I2um\nCTbbKfpI++li/6ZUXcqJGUFKAbwJSDiujyXrWDaGKOY6maW7WI1l9fKRLo83GIGU\nNapF+7bj87PcHPQWuG/O1zoWDdInIxyB0wrqff2vG1QuplpZAdKd0dB78W31/M1p\nv4AUb8X/AgMBAAECggEADC7HndfoFzgF0Wv6XxDIyhzXoAZQwac+ntPs8of+bqEu\n9ijJ3sKJnn+0UWt+bIaAoUj3MFGgPkGhJaYn0NjOQaWJ0RkVpi7BPF+yUmghxJpB\nfkRtZrLMzx9R9D9FyCGpQoWig3WIsteh25qj/pAgp+ChqI6ih41i9uq7uOpmHtBt\niy0ATiyDgzMlhPTdKA77b2WGnvel86D9YGwAB2n/b369Z7IB4RF/KWcjcCKdqw7i\n+QKvW5b2asyfMl6RFqPXDyjOX6Hg3TRO0OsPBOJRGZ4sfKH1hIPPe6jLQBqw6EQI\nyxIvzvx4CtIVQfpOlwnWUlv3busgP3kMOKFmg/iA2QKBgQD2o7S7p/UDTkIG7h1L\nsT/Eld7EO9f4JoobJ0ldk8YesbBFU17NZErvakk+BHMwuOq3UeSZ0lPMpBaHIbD8\nuonuYalHwdkrT/+JFEmwksdojV0lYNlQq0O39MWNv8TX5zzKHeX/wPTfpJAQmxYE\nHN6NuEFNwYTjepRbX9TROpUGlwKBgQDtpU9iv/5WaVRTKaMDj8sacp1ejbFxur8g\nPozOMznuHgimb5lDzuamniykmTx20HFINruKhSuNOh1s5NtW00bLztxjS9yz6NC4\n5g5jiA5RJKSs3e1n9Bd7J1MFWEw07zWjXDbJ4GyQSMGCS+OQc2KJ6jcl4H+9z2Jd\nRBy9FiJQ2QKBgQDY7IkkV4fmnWjzQXCgx0ento0UmPHNvs/PLBGZ7UPecTfw8W+7\nRE+oHRpIIo/RtYIzNCLUq6mqnlN2DMrmrYZtFJZXl4ZTUuwUe7SIScB7E4JuQq1A\nBzHrVKyAjL8riaTsu7kz5Vk6bjmLcWu+uEmB6iH9qowfqwtbBoFeeKDkBwKBgQCz\nrayDHmTf0s2V/0IofDz1JzmC9yD1u1ustn5hnWusdPrXVEOOeE3+JlPcs5t6vgkY\nr4FGr3+JTSpYXgTU9fNuP150mTQqttmxIwg4CvPAODNmHHnWgkCKteXYgbVExKRK\nentWUZ/jy467xEMvwX38hqDhu4b57WYS3F/aO3UAqQKBgQDRtKd1EhXl5bVbIeUk\njUGIukdmJwUjb+5gkqonOAUto+yZewiw/4MyA7f7pPkXhEHhwH37JM7L4JZ4LV9T\nKymubCUOMfCTxwJEMDJE2Ahr91FGyo6+qvc6YTk/K0XGdo39FVS0azokFPbEn6Za\nhz9F1403PnU43C2IZMeZw606sQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "dialogflow-nextjs-bot@reusechatbot.iam.gserviceaccount.com",
+  "client_id": "115686212997588605194",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/dialogflow-nextjs-bot%40reusechatbot.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
